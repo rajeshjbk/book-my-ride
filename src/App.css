@@ -1,0 +1,58 @@
+#parent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#fhead {
+  background: linear-gradient(red, blue);
+  color: transparent;
+  background-clip: text;
+}
+
+#source,
+#destination,
+#date {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  column-gap: 20px;
+}
+
+#source-city,
+input {
+  height: 40px;
+  width: 200px;
+  border: 1px solid black;
+  font-size: 18px;
+}
+
+#personal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  row-gap: 10px;
+  border: 1px solid black;
+  padding: 20px;
+}
+
+.inp {
+  width: 300px;
+}
+
+#download-btn {
+  height: 45px;
+  width: fit-content;
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 12px;
+  background-color: white;
+  color: blue;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+
+  box-shadow: -4px -5px 8px black, 4px 5px 8px black;
+}
